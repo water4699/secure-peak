@@ -263,7 +263,7 @@ export default function Home() {
                   </div>
                 </div>
                 <div className="text-4xl font-black text-energy mb-2">
-                  {displayRecords.filter(r => r.isEncrypted).length}
+                  {displayRecords.filter(r => r.encrypted).length}
                 </div>
                 <div className="text-sm font-medium text-muted-foreground mb-2">Encrypted Data</div>
                 <div className="text-xs text-muted-foreground">FHE-protected records</div>
@@ -281,7 +281,7 @@ export default function Home() {
                   </div>
                 </div>
                 <div className="text-4xl font-black text-accent mb-2">
-                  {displayRecords.filter(r => !r.isEncrypted).length}
+                  {displayRecords.filter(r => !r.encrypted).length}
                 </div>
                 <div className="text-sm font-medium text-muted-foreground mb-2">Decrypted Data</div>
                 <div className="text-xs text-muted-foreground">Verified & accessible</div>

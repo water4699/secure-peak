@@ -131,7 +131,7 @@ const ConsumptionGraph = ({ data }: ConsumptionGraphProps) => {
             }}
             labelStyle={{ color: 'hsl(var(--foreground))', fontWeight: 'bold' }}
             itemStyle={{ color: 'hsl(var(--energy))' }}
-            formatter={(value: any, name: string) => [
+            formatter={(value: number | string, name: string) => [
               `${value} kWh`,
               name === 'consumption' ? 'Energy Usage' : name
             ]}

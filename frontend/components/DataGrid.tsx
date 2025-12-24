@@ -3,7 +3,7 @@
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { Lock, Unlock, Eye, Calendar, Zap, AlertTriangle, Shield, CheckCircle, Clock, Database } from "lucide-react";
+import { Lock, Unlock, Calendar, Zap, AlertTriangle, Shield, CheckCircle, Clock, Database } from "lucide-react";
 import { useAccount } from "wagmi";
 
 export interface ConsumptionRecord {
